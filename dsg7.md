@@ -1,1 +1,1 @@
-https://www.instagram.com
+instagram.com
