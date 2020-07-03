@@ -1,0 +1,1 @@
+Bir Hata Oluştu. #Kandex
