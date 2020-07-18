@@ -1,1 +1,1 @@
-Bir Hata Oluştu. #Kandex
+Payımı Veri lan :). #Kandex
