@@ -1,1 +1,1 @@
-discordfreenitro
+freenitro
